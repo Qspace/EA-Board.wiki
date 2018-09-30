@@ -9,7 +9,7 @@ You can change the slide switch to choose boot from:
 
 -Fuse source(valid when OTP fuse = 1): it contains various boot peripheral which available for IMX6SoloX boot rom.
 
-EA board does not support boot from SD card by default(OTP fuse =0) like NXP Sabre board or UdooNEO board, so there is one way to re-flash uboot img to eMMC flasg: Use Mfg tool
+EA board does not support boot from SD card by default(OTP fuse =0) like NXP Sabre board or UdooNEO board, so there is one way to re-flash uboot img to eMMC flash: Use Mfg tool
 
 For use Mfg tool(only available on Window), first time you need set EA slide switch to boot on OTG.
 https://www.embeddedartists.com/sites/default/files/docs/datasheet/EACOM_Board_Specification.pdf
